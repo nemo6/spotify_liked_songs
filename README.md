@@ -1,4 +1,4 @@
-# spotify_liked_songs
+# spotify liked songs
 
 #|title|artists|album
 -|-|-|-
